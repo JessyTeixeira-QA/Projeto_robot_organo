@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.3 on linux)" generated="2025-12-11T13:11:14.148213" rpa="false" schemaversion="5">
+<suite id="s1" name="Testes" source="/home/jessica/ROBOT_FRAMEWORK/Projeto_robot/testes">
+<suite id="s1-s1" name="Preenchimento Correto" source="/home/jessica/ROBOT_FRAMEWORK/Projeto_robot/testes/preenchimento_correto.robot">
+<test id="s1-s1-t1" name="Verificar se ao preencher corretamente o formulário os dados são inseridos corretamente na lista e se um novo card é criado no time escolhido" line="7">
+<kw name="Dado que eu acesse o Organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:14.373210" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3001/'.</msg>
+<arg>http://localhost:3001/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-11T13:11:14.373029" elapsed="0.483704"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-11T13:11:14.856971" elapsed="0.013180"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${CAMPO_NOME}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-12-11T13:11:14.870329" elapsed="0.010367"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:14.372289" elapsed="0.508568"/>
+</kw>
+<kw name="Dado que eu preencha os campos do formulário">
+<msg time="2025-12-11T13:11:14.882924" level="FAIL">No keyword with name 'Dado que eu preencha os campos do formulário' found.</msg>
+<status status="FAIL" start="2025-12-11T13:11:14.882856" elapsed="0.000120">No keyword with name 'Dado que eu preencha os campos do formulário' found.</status>
+</kw>
+<kw name="E clique no botão &quot;Criar Card&quot;" owner="cadastro_organo">
+<status status="NOT RUN" start="2025-12-11T13:11:14.883188" elapsed="0.000032"/>
+</kw>
+<kw name="Então identificar o card no time esperado" owner="cadastro_organo">
+<status status="NOT RUN" start="2025-12-11T13:11:14.883327" elapsed="0.000021"/>
+</kw>
+<kw name="Fechar o navegador" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-11T13:11:14.883773" elapsed="0.090442"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:14.883551" elapsed="0.090820"/>
+</kw>
+<status status="FAIL" start="2025-12-11T13:11:14.371643" elapsed="0.602854">No keyword with name 'Dado que eu preencha os campos do formulário' found.</status>
+</test>
+<test id="s1-s1-t2" name="Verificar se é possivel criar mais de um card se preenchermos os campos corretamente" line="12">
+<kw name="Dado que eu acesse o Organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:14.975970" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3001/'.</msg>
+<arg>http://localhost:3001/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-11T13:11:14.975750" elapsed="0.462197"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-11T13:11:15.438224" elapsed="0.013724"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${CAMPO_NOME}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-12-11T13:11:15.452112" elapsed="0.008953"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:14.975424" elapsed="0.485788"/>
+</kw>
+<kw name="Dado que eu preencha os campos do formulário">
+<msg time="2025-12-11T13:11:15.464671" level="FAIL">No keyword with name 'Dado que eu preencha os campos do formulário' found.</msg>
+<status status="FAIL" start="2025-12-11T13:11:15.464546" elapsed="0.000195">No keyword with name 'Dado que eu preencha os campos do formulário' found.</status>
+</kw>
+<kw name="E clique no botão &quot;Criar Card&quot;" owner="cadastro_organo">
+<status status="NOT RUN" start="2025-12-11T13:11:15.465015" elapsed="0.000045"/>
+</kw>
+<kw name="Então identificar 3 cards no time esperado" owner="cadastro_organo">
+<status status="NOT RUN" start="2025-12-11T13:11:15.465270" elapsed="0.000034"/>
+</kw>
+<kw name="Fechar o navegador" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-11T13:11:15.465915" elapsed="0.065616"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:15.465605" elapsed="0.066147"/>
+</kw>
+<status status="FAIL" start="2025-12-11T13:11:14.974872" elapsed="0.557043">No keyword with name 'Dado que eu preencha os campos do formulário' found.</status>
+</test>
+<test id="s1-s1-t3" name="Verificar se é possível criar um card para cada time se preenchermos os campos corretamente" line="17">
+<kw name="Dado que eu acesse o Organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:15.533136" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3001/'.</msg>
+<arg>http://localhost:3001/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-11T13:11:15.532937" elapsed="0.464229"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-11T13:11:15.997421" elapsed="0.014097"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${CAMPO_NOME}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.011774" elapsed="0.009798"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:15.532676" elapsed="0.489015"/>
+</kw>
+<kw name="Dado que eu preencha os campos do formulário">
+<msg time="2025-12-11T13:11:16.024066" level="FAIL">No keyword with name 'Dado que eu preencha os campos do formulário' found.</msg>
+<status status="FAIL" start="2025-12-11T13:11:16.023965" elapsed="0.000170">No keyword with name 'Dado que eu preencha os campos do formulário' found.</status>
+</kw>
+<kw name="Então criar card e identificar 1 card em cada time disponível" owner="cadastro_organo">
+<status status="NOT RUN" start="2025-12-11T13:11:16.024476" elapsed="0.000060"/>
+</kw>
+<kw name="Fechar o navegador" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.025179" elapsed="0.063343"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:16.024853" elapsed="0.063852"/>
+</kw>
+<status status="FAIL" start="2025-12-11T13:11:15.532237" elapsed="0.556574">No keyword with name 'Dado que eu preencha os campos do formulário' found.</status>
+</test>
+<status status="FAIL" start="2025-12-11T13:11:14.166251" elapsed="1.923002"/>
+</suite>
+<suite id="s1-s2" name="Preenchimento Incorreto" source="/home/jessica/ROBOT_FRAMEWORK/Projeto_robot/testes/preenchimento_incorreto.robot">
+<test id="s1-s2-t1" name="Verificar se quando um campo obrigatório não for preenchido corretamente o sistema exibe uma mensagem de campo obrigatório" line="7">
+<kw name="Dado que eu acesse o Organo" owner="setup_teardown" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:16.095253" level="INFO">Opening browser 'chrome' to base url 'http://localhost:3001/'.</msg>
+<arg>http://localhost:3001/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.095033" elapsed="0.460688"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.556155" elapsed="0.014056"/>
+</kw>
+<kw name="Wait Until Page Contains Element" owner="SeleniumLibrary">
+<arg>${CAMPO_NOME}</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` appears on the current page.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.570522" elapsed="0.010119"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:16.094690" elapsed="0.486079"/>
+</kw>
+<kw name="Dado que eu clique no botão &quot;Criar Card&quot;" owner="cadastro_organo">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:16.581560" level="INFO">Clicking element 'id:form-botao'.</msg>
+<arg>${BOTAO_CARD}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.581357" elapsed="0.068713"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:16.581038" elapsed="0.069132"/>
+</kw>
+<kw name="Então sistema deve apresentar mensagem de campo obrigatório" owner="cadastro_organo">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:16.669722" level="INFO">Element 'id:form-nome-erro' is displayed.</msg>
+<arg>id:form-nome-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.650625" elapsed="0.019221"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:16.688667" level="INFO">Element 'id:form-cargo-erro' is displayed.</msg>
+<arg>id:form-cargo-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.670071" elapsed="0.018689"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-12-11T13:11:16.704830" level="INFO">Element 'id:form-times-erro' is displayed.</msg>
+<arg>id:form-times-erro</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.688924" elapsed="0.016003"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:16.650380" elapsed="0.054633"/>
+</kw>
+<kw name="Fechar o navegador" owner="setup_teardown" type="TEARDOWN">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-12-11T13:11:16.705533" elapsed="0.060802"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:16.705310" elapsed="0.061181"/>
+</kw>
+<status status="PASS" start="2025-12-11T13:11:16.094004" elapsed="0.672651"/>
+</test>
+<status status="PASS" start="2025-12-11T13:11:16.089748" elapsed="0.677285"/>
+</suite>
+<status status="FAIL" start="2025-12-11T13:11:14.148859" elapsed="2.618543"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="3" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Testes" id="s1" pass="1" fail="3" skip="0">Testes</stat>
+<stat name="Preenchimento Correto" id="s1-s1" pass="0" fail="3" skip="0">Testes.Preenchimento Correto</stat>
+<stat name="Preenchimento Incorreto" id="s1-s2" pass="1" fail="0" skip="0">Testes.Preenchimento Incorreto</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
