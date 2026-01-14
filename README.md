@@ -95,12 +95,12 @@ robot testes
 
 The test suite includes the following scenarios:
 
-| Test Scenario             | Description                                                                                                                            |
-| :------------------------ | :------------------------------------------------------------------------------------------------------------------------------------- |
+| Test Scenario               | Description                                                                                                                            |
+| :-------------------------- | :------------------------------------------------------------------------------------------------------------------------------------- |
 | **Correct Form Submission** | Validates the creation of an employee card with valid data and its correct placement in the chosen team.                                 |
-| **Multiple Card Creation**| Verifies the ability to create multiple employee cards sequentially with correct data.                                                   |
-| **Cards per Team**        | Confirms the creation of an employee card for each available team when valid data is provided.                                           |
-| **Mandatory Fields**      | Validates the display of error messages for empty mandatory fields upon form submission.                                                 |
+| **Multiple Card Creation**  | Verifies the ability to create multiple employee cards sequentially with correct data.                                                   |
+| **Cards per Team**          | Confirms the creation of an employee card for each available team when valid data is provided.                                           |
+| **Mandatory Fields**        | Validates the display of error messages for empty mandatory fields upon form submission.                                                 |
 
 ## License
 
